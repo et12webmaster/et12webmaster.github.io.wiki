@@ -3,4 +3,4 @@
   <img src="https://et12.edu.ar/imgs/computacion/vamoaprogramabanner.png">
 </p>
 
-##Bienvenidos a la Wiki de nuestra página WEB
+¡Bienvenidos a la Wiki de nuestra página WEB!
