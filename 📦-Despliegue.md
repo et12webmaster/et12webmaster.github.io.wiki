@@ -9,5 +9,3 @@ hugo server -D --renderToMemory
 ```bash
 hugo server --renderToMemory
 ```
-
-Para correr el sitio con los drafts visibles.
