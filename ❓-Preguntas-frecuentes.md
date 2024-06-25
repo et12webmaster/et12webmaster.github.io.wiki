@@ -4,30 +4,50 @@
 
 * **Partial**
 
-> **/So:** Usado en el desarrollo de aplicaciones web y frameworks para incluir fragmentos reutilizables de plantillas.
+> **Uso:**  Úsalo para el Desarrollo de aplicaciones web y frameworks para incluir fragmentos reutilizables de plantillas.
 
-> **Shortcode:** Usado en CMS como WordPress para incluir funcionalidades dinámicas dentro del contenido.
+> **Finalidad:** Este Ayuda a evitar la duplicación de código al reutilizar componentes en diferentes partes de la aplicación.
 
-* **Finalidad:**
+> **Implementación:** Incluye fragmentos de HTML/plantillas que se insertan en otros archivos de plantilla.
 
-> **Partial:** Ayuda a evitar la duplicación de código al reutilizar componentes en diferentes partes de la aplicación.
+* **Shortcode**
 
-> **Shortcode:** Facilita la inclusión de funciones complejas en contenido estático de manera simple.
+> **Uso:** Utilízalo en CMS como WordPress para incluir funcionalidades dinámicas dentro del contenido.
 
-* **Implementación:**
+> **Finalidad:** Facilita la inclusión de funciones complejas en contenido estático de manera simple.
 
-> **Partial:** Incluye fragmentos de HTML/plantillas que se insertan en otros archivos de plantilla.
-
-> **Shortcode:** Utiliza etiquetas o códigos breves que el CMS procesa y reemplaza con el contenido correspondiente.
-
+> **Implementación:** Utiliza las etiquetas o códigos breves que el CMS procesa y reemplázalo con el contenido correspondiente.
 
 ***
 
-#### Como creo e invoco mi primer Partial
+### ¿Cómo creo e invoco mi primer Partial?
 
-> 969
-***
-#### Como creo e invoco mi primer Shortcode
+*  **Crea el archivo del Partial**
 
-> 9696
+> Entra a la carpeta layouts/partials dentro de tu proyecto Hugo.
+
+> Crea un archivo .html para tu Partial. Por ejemplo, header.html.
+
+* **Escribir el código del Partial**
+
+> Abrir header.html y escribe el HTML que deseas reutilizar.
+
+*  **Invocar el Partial**
+
+> Abrí la plantilla en la que deseas incluir el Partial. Por ejemplo, layouts/_default/baseof.html. Usa la función partial de Hugo para incluir el Partial.
+
 ***
+
+### ¿Cómo creo e invoco mi primer Shortcode?
+
+ * **Crea el archivo del Shortcode**
+
+> Entra a la carpeta layouts/shortcodes dentro de tu proyecto Hugo. Crea un archivo .html para tu shortcode. Por ejemplo, myshortcode.html.
+
+> Escribí el código del shortcode. Abrí myshortcode.html y escribí el HTML/Go Templating que deseas reutilizar.
+
+* **Invocar el Shortcode**
+
+> Usa el shortcode en un archivo de contenido. Abrí un archivo de contenido en content/, por ejemplo, content/posts/my-first-post.md.
+
+> Invoca el shortcode usando la sintaxis de Hugo.
